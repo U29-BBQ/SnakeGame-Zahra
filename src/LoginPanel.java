@@ -27,3 +27,4 @@ public class LoginPanel extends JPanel {
         scoreButton.addActionListener(e -> frame.showHighscores());
     }
 }
+
