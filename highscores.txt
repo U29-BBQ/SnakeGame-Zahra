@@ -1,0 +1,4 @@
+Ali;6
+Sara;3
+suphia;8
+Alex;6
